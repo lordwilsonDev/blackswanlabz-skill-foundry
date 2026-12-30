@@ -1,0 +1,812 @@
+{
+  "suite": "workforce-interoperability-record-gate-v1",
+  "date": "2026-12-29",
+  "synthetic_only": true,
+  "total": 100,
+  "passed": 100,
+  "failed": 0,
+  "expected_complete": 20,
+  "expected_hold": 80,
+  "results": [
+    {
+      "case": "complete live shape 0",
+      "expected": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 1",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 2",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 3",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete live shape 4",
+      "expected": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 5",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 6",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 7",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete live shape 8",
+      "expected": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 9",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 10",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 11",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete live shape 12",
+      "expected": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 13",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 14",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 15",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete live shape 16",
+      "expected": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 17",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 18",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "complete synthetic shape 19",
+      "expected": "SYNTHETIC_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "wrong contract hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract bytes/hash mismatch"
+    },
+    {
+      "case": "wrong task",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "task_id mismatch"
+    },
+    {
+      "case": "wrong organization",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "organization_id mismatch"
+    },
+    {
+      "case": "wrong revision",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "revision mismatch"
+    },
+    {
+      "case": "wrong scope",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "scope mismatch"
+    },
+    {
+      "case": "wrong record kind",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "record kind mismatch"
+    },
+    {
+      "case": "unknown scope",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "unresolved scope"
+    },
+    {
+      "case": "expired contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract is stale, future or expired"
+    },
+    {
+      "case": "future contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract is stale, future or expired"
+    },
+    {
+      "case": "contract revoked",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "revoked or unknown revocation"
+    },
+    {
+      "case": "record revoked",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "revoked or unknown revocation"
+    },
+    {
+      "case": "unknown revocation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "revoked or unknown revocation"
+    },
+    {
+      "case": "unconfirmed contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract not owner confirmed"
+    },
+    {
+      "case": "owner equals backup",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "owner and backup must differ"
+    },
+    {
+      "case": "reviewer equals learner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "reviewer must be independent of learner/author"
+    },
+    {
+      "case": "reviewer equals author",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "reviewer must be independent of learner/author"
+    },
+    {
+      "case": "unknown reviewer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "unresolved reviewer_id"
+    },
+    {
+      "case": "learner equals owner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "learner cannot own approval"
+    },
+    {
+      "case": "missing consent",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid learner_consent_ref"
+    },
+    {
+      "case": "missing qualifications",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid reviewer_qualification_ref"
+    },
+    {
+      "case": "missing learning plan",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid learning_plan_ref"
+    },
+    {
+      "case": "missing accessibility path",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid accessibility_path_ref"
+    },
+    {
+      "case": "open blockers",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "open or unknown blockers"
+    },
+    {
+      "case": "teachback fail",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "teach-back not passed"
+    },
+    {
+      "case": "truthy string not pass",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "teach-back not passed"
+    },
+    {
+      "case": "scope not understood",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "scope/stop understanding missing"
+    },
+    {
+      "case": "missing prereq",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "prerequisite coverage mismatch"
+    },
+    {
+      "case": "duplicate prereq",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate prerequisite_id"
+    },
+    {
+      "case": "missing result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case result coverage mismatch"
+    },
+    {
+      "case": "duplicate result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate case_id"
+    },
+    {
+      "case": "missing required case",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "insufficient cases"
+    },
+    {
+      "case": "no held out case",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "normal/held-out/negative/exception coverage incomplete"
+    },
+    {
+      "case": "wrong outcome",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "observed outcome mismatch"
+    },
+    {
+      "case": "timeout",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case did not pass"
+    },
+    {
+      "case": "skipped",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case did not pass"
+    },
+    {
+      "case": "inconclusive",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case did not pass"
+    },
+    {
+      "case": "wrong reviewer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case reviewer mismatch"
+    },
+    {
+      "case": "wrong support",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case support mismatch"
+    },
+    {
+      "case": "wrong mode",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case scope/mode mismatch"
+    },
+    {
+      "case": "future result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case date stale or future"
+    },
+    {
+      "case": "stale result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "case date stale or future"
+    },
+    {
+      "case": "missing result evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid evidence_ref"
+    },
+    {
+      "case": "duplicate result evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate evidence reference"
+    },
+    {
+      "case": "incomplete principles",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "all seven value attestations required"
+    },
+    {
+      "case": "missing attestation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "required attestations missing or extra"
+    },
+    {
+      "case": "duplicate attestation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate kind"
+    },
+    {
+      "case": "refused consent",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "attestation unresolved"
+    },
+    {
+      "case": "expired approval",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "attestation expired/future/wrong date"
+    },
+    {
+      "case": "wrong attestation hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "attestation hash mismatch"
+    },
+    {
+      "case": "wrong approval scope",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "attestation scope mismatch"
+    },
+    {
+      "case": "wrong owner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "wrong process owner"
+    },
+    {
+      "case": "access checker same as learner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "access authority not separately identified"
+    },
+    {
+      "case": "access checker same as owner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "access authority not separately identified"
+    },
+    {
+      "case": "same approval receipt",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate attestation receipt"
+    },
+    {
+      "case": "restricted independence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "restricted task cannot leave sandbox"
+    },
+    {
+      "case": "supervised independence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "supervised task cannot be independent"
+    },
+    {
+      "case": "contradictory action scope",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contradictory action scope"
+    },
+    {
+      "case": "unapproved support",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "support mode not allowed"
+    },
+    {
+      "case": "unsupported schema",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "unsupported schema"
+    },
+    {
+      "case": "invalid date",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid record"
+    },
+    {
+      "case": "empty contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid record"
+    },
+    {
+      "case": "empty evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid record"
+    },
+    {
+      "case": "list contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "root must be an object"
+    },
+    {
+      "case": "scalar evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "root must be an object"
+    },
+    {
+      "case": "invalid UTF8",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid record"
+    },
+    {
+      "case": "duplicate contract key",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate JSON key"
+    },
+    {
+      "case": "duplicate evidence key",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate JSON key"
+    },
+    {
+      "case": "nonfinite JSON",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "invalid numeric constant"
+    },
+    {
+      "case": "oversized contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "record exceeds size limit"
+    },
+    {
+      "case": "oversized evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "record exceeds size limit"
+    },
+    {
+      "case": "mutated approved bytes",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract bytes/hash mismatch"
+    },
+    {
+      "case": "truncated evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid record"
+    },
+    {
+      "case": "value gate declined love",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined safety",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined abundance",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined growth",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined transparency",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined never_harm",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "value gate declined golden_rule",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "value gate unresolved"
+    },
+    {
+      "case": "past expiry replay",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "contract is stale, future or expired"
+    }
+  ]
+}

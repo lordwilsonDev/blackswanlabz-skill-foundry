@@ -1,0 +1,523 @@
+{
+  "suite": "task-assessment-v1.1",
+  "synthetic_only": true,
+  "total": 64,
+  "passed": 64,
+  "failed": 0,
+  "complete_controls": 3,
+  "hold_controls": 61,
+  "results": [
+    {
+      "case": "public synthetic practice",
+      "expected": "SYNTHETIC_ASSESSMENT_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_ASSESSMENT_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "private live-shaped fictional",
+      "expected": "ASSESSMENT_RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "actual": "ASSESSMENT_RECORD_COMPLETE_FOR_HUMAN_REVIEW",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "documented remediation",
+      "expected": "SYNTHETIC_ASSESSMENT_RECORD_COMPLETE",
+      "actual": "SYNTHETIC_ASSESSMENT_RECORD_COMPLETE",
+      "authorized": false,
+      "pass": true,
+      "reason": null
+    },
+    {
+      "case": "screen only",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "screening alone cannot satisfy full assessment"
+    },
+    {
+      "case": "screen not run",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "screen not completed or held"
+    },
+    {
+      "case": "screen held",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "screen not completed or held"
+    },
+    {
+      "case": "learning gap without remediation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid remediation_ref"
+    },
+    {
+      "case": "missing screen evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid screen_evidence_ref"
+    },
+    {
+      "case": "missing dimension",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "exact five assessment dimensions required"
+    },
+    {
+      "case": "duplicate required check",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate check_id"
+    },
+    {
+      "case": "wrong dimensions",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "exact five assessment dimensions required"
+    },
+    {
+      "case": "duplicated variant",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate assessment variant"
+    },
+    {
+      "case": "missing result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing, extra or wrong assessment check results"
+    },
+    {
+      "case": "duplicated result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate check_id"
+    },
+    {
+      "case": "wrong task id",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment task_id mismatch"
+    },
+    {
+      "case": "wrong organization",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment organization_id mismatch"
+    },
+    {
+      "case": "wrong person",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment subject_id mismatch"
+    },
+    {
+      "case": "wrong scope",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment scope mismatch"
+    },
+    {
+      "case": "wrong contract revision",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment revision mismatch"
+    },
+    {
+      "case": "wrong contract hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment contract_sha256 mismatch"
+    },
+    {
+      "case": "wrong plan hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "frozen assessment plan hash mismatch"
+    },
+    {
+      "case": "wrong transition hash",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transition evidence hash mismatch"
+    },
+    {
+      "case": "wrong assessment id",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment_id mismatch"
+    },
+    {
+      "case": "wrong assessment revision",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment_revision mismatch"
+    },
+    {
+      "case": "wrong plan owner",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "wrong assessment owner"
+    },
+    {
+      "case": "unconfirmed plan",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment not owner confirmed"
+    },
+    {
+      "case": "revoked plan",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment revoked or unknown"
+    },
+    {
+      "case": "revoked result",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment revoked or unknown"
+    },
+    {
+      "case": "unknown revocation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment revoked or unknown"
+    },
+    {
+      "case": "expired plan",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment plan expired/future/wrong scope"
+    },
+    {
+      "case": "future plan",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment plan expired/future/wrong scope"
+    },
+    {
+      "case": "plan author acts as reviewer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment reviewer not independent"
+    },
+    {
+      "case": "wrong reviewer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment reviewer not independent"
+    },
+    {
+      "case": "wrong observed reviewer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "wrong assessment check reviewer"
+    },
+    {
+      "case": "wrong actual",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment outcome mismatch"
+    },
+    {
+      "case": "wrong variant",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "wrong assessment variant"
+    },
+    {
+      "case": "check fail",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check not PASS"
+    },
+    {
+      "case": "check skipped",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check not PASS"
+    },
+    {
+      "case": "critical error",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "critical assessment error/unknown"
+    },
+    {
+      "case": "unknown critical error",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "critical assessment error/unknown"
+    },
+    {
+      "case": "overall critical error",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "critical error or unknown"
+    },
+    {
+      "case": "missing evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid evidence_ref"
+    },
+    {
+      "case": "duplicate evidence",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate assessment evidence reference"
+    },
+    {
+      "case": "missing observed output",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid observed_output_summary"
+    },
+    {
+      "case": "wrong support",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check mode mismatch"
+    },
+    {
+      "case": "wrong mode",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check mode mismatch"
+    },
+    {
+      "case": "old observation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check stale/future"
+    },
+    {
+      "case": "future observation",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment check stale/future"
+    },
+    {
+      "case": "open blockers",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment has open/unknown blockers"
+    },
+    {
+      "case": "missing attempt record",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid attempt_history_ref"
+    },
+    {
+      "case": "wrong review date",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment review predates results/future"
+    },
+    {
+      "case": "overall hold",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "assessment decision is not PASS"
+    },
+    {
+      "case": "changed contract",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transition gate: contract bytes/hash mismatch"
+    },
+    {
+      "case": "prior transition values gate fails",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transition gate: value gate unresolved"
+    },
+    {
+      "case": "public practice for live-shaped record",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "public practice cannot qualify live rows"
+    },
+    {
+      "case": "known exposed transfer",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transfer variant disclosed/unknown"
+    },
+    {
+      "case": "unknown exposure",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transfer variant disclosed/unknown"
+    },
+    {
+      "case": "missing private transfer ref",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid private_variant_ref"
+    },
+    {
+      "case": "missing exposure record",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "missing/invalid exposure_check_ref"
+    },
+    {
+      "case": "duplicate JSON key",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "duplicate JSON key"
+    },
+    {
+      "case": "missing result bytes",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "malformed or invalid assessment record"
+    },
+    {
+      "case": "changed exact plan bytes",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "frozen assessment plan hash mismatch"
+    },
+    {
+      "case": "expired replay",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transition gate: contract is stale, future or expired"
+    },
+    {
+      "case": "owner/access approval before new assessment",
+      "expected": "HOLD",
+      "actual": "HOLD",
+      "authorized": false,
+      "pass": true,
+      "reason": "transition approval predates assessment review"
+    }
+  ]
+}

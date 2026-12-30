@@ -1,0 +1,14 @@
+interface:
+  display_name: BlackSwanLabz Workforce Interoperability
+  short_description: Verify task-level cross-role readiness and handoffs
+  default_prompt: Use $blackswanlabz-workforce-interoperability to build a safe, verified
+    transition between these roles.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

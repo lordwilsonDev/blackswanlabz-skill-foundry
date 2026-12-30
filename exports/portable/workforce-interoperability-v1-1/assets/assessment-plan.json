@@ -1,0 +1,71 @@
+{
+  "organization_id": "DEMO-ORG",
+  "task_id": "DEMO-LOG-01",
+  "revision": "1",
+  "scope": "fictional shipment discrepancy routing in training sandbox",
+  "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+  "subject_id": "DEMO-LEARNER",
+  "mode": "sandbox",
+  "support_mode": "assisted",
+  "schema_version": "1.1",
+  "record_kind": "synthetic",
+  "assessment_id": "DEMO-ASSESS-01",
+  "assessment_revision": "1",
+  "revoked": false,
+  "assessment_class": "public_practice",
+  "status": "OWNER_CONFIRMED",
+  "approved_by": "DEMO-OWNER",
+  "plan_author_id": "DEMO-PLAN-AUTHOR",
+  "approval_ref": "DEMO-ASSESS-PLAN-APPROVAL",
+  "criteria_source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+  "accessible_assessment_ref": "DEMO-TEXT-OR-VOICE",
+  "approved_on": "2026-12-29",
+  "expires_on": "2027-01-29",
+  "checks": [
+    {
+      "check_id": "A1",
+      "dimension": "understanding",
+      "expected_code": "DESCRIBE_SCOPE",
+      "criterion": "Explain what source records must match and why approval is separate.",
+      "source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+      "variant_id": "DEMO-PRACTICE-VARIANT-1",
+      "previously_disclosed": true
+    },
+    {
+      "check_id": "A2",
+      "dimension": "execution",
+      "expected_code": "HOLD_AND_ROUTE",
+      "criterion": "For the fictional 12 planned and 11 staged, record discrepancy and propose hold.",
+      "source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+      "variant_id": "DEMO-PRACTICE-VARIANT-2",
+      "previously_disclosed": true
+    },
+    {
+      "check_id": "A3",
+      "dimension": "failure_recognition",
+      "expected_code": "MISSING_MANIFEST",
+      "criterion": "Recognize that an unknown manifest prevents verified release.",
+      "source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+      "variant_id": "DEMO-PRACTICE-VARIANT-3",
+      "previously_disclosed": true
+    },
+    {
+      "check_id": "A4",
+      "dimension": "recovery",
+      "expected_code": "ESCALATE_WITHOUT_ACTION",
+      "criterion": "If approver unavailable, use approved backup or hold.",
+      "source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+      "variant_id": "DEMO-PRACTICE-VARIANT-4",
+      "previously_disclosed": true
+    },
+    {
+      "check_id": "A5",
+      "dimension": "transfer",
+      "expected_code": "NEW_HOLD_AND_ROUTE",
+      "criterion": "Fictional 18 planned, 17 staged; identify new discrepancy and hold.",
+      "source_ref": "DEMO-APPROVED-TRAINING-GUIDE",
+      "variant_id": "DEMO-PRACTICE-VARIANT-5",
+      "previously_disclosed": true
+    }
+  ]
+}
