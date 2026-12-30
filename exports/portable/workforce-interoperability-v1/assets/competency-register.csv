@@ -1,0 +1,2 @@
+subject_id,current_role,destination_role,organization_id,task_id,task_revision,contract_sha256,approved_scope,support_mode,status,evidence_ref,qualified_reviewer_ref,owner_decision_ref,access_authority_ref,consent_ref,valid_from,valid_until,primary_or_backup,backup_subject_id,open_issue_ref,last_review,next_review
+SYNTHETIC-ONLY,receiving,logistics,DEMO-ORG,DEMO-LOG-01,1,,training only,assisted,DRAFT,,,,,,,,backup candidate,,,,

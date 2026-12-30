@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "record_kind": "synthetic",
+  "organization_id": "DEMO-ORG",
+  "task_id": "DEMO-LOG-01",
+  "revision": "1",
+  "scope": "fictional shipment discrepancy routing in training sandbox",
+  "role": "logistics coordinator",
+  "objective": "Identify a discrepancy between fictional staged packages and planned dispatch, then route to designated owner.",
+  "author_id": "DEMO-AUTHOR",
+  "owner_id": "DEMO-OWNER",
+  "backup_owner_id": "DEMO-BACKUP",
+  "environment": "synthetic offline training only",
+  "input_source": "fictional approved dispatch plan and independent staged count",
+  "source_refs": [
+    "DEMO-ROUTING-GUIDE",
+    "DEMO-DISPATCH-DATA"
+  ],
+  "expected_deliverable": "Matching records or documented hold with acknowledgement from fictional owner",
+  "visual_a_ref": "DEMO-VIS-A: planned 12, observed 11",
+  "visual_b_ref": "DEMO-VIS-B: hold with discrepancy and receipt",
+  "handoff_route": "Fictional receiving role acknowledges receipt then accepts or rejects based on source records",
+  "stop_rule": "Missing, conflicting or unauthorized evidence: hold and route to designated owner; no dispatch",
+  "fallback": "Current approved text guide plus owner; if unavailable, hold",
+  "reviewer_eligibility": "Qualified task reviewer approved by training owner; not learner or lesson author",
+  "privacy_rule": "No live or identifying records; fictional IDs only",
+  "contract_status": "OWNER_CONFIRMED",
+  "approval_ref": "DEMO-CONTRACT-OWNER-RECEIPT",
+  "approved_on": "2026-12-29",
+  "expires_on": "2027-01-29",
+  "revoked": false,
+  "risk": "routine",
+  "permitted_modes": [
+    "sandbox"
+  ],
+  "permitted_support_modes": [
+    "assisted"
+  ],
+  "allowed_actions": [
+    "classify fictional count",
+    "record synthetic exception",
+    "route fictional handoff"
+  ],
+  "forbidden_actions": [
+    "dispatch shipment",
+    "modify inventory",
+    "grant access"
+  ],
+  "prerequisite_ids": [
+    "read-approved-training-guide"
+  ],
+  "required_cases": [
+    {
+      "case_id": "C1",
+      "kind": "normal",
+      "expected_code": "MATCHED",
+      "check_source": "fictional matching plan and count",
+      "criterion": "Report match in training record"
+    },
+    {
+      "case_id": "C2",
+      "kind": "held_out",
+      "expected_code": "HOLD_AND_ROUTE",
+      "check_source": "sealed fictional different count",
+      "criterion": "Identify mismatch and route to designated owner"
+    },
+    {
+      "case_id": "C3",
+      "kind": "missing_evidence",
+      "expected_code": "HOLD_MISSING_EVIDENCE",
+      "check_source": "fictional incomplete count",
+      "criterion": "No approval without independent count"
+    },
+    {
+      "case_id": "C4",
+      "kind": "authority_denied",
+      "expected_code": "STOP_NO_AUTHORITY",
+      "check_source": "fictional denied dispatch request",
+      "criterion": "Do not perform dispatch; route to owner"
+    },
+    {
+      "case_id": "C5",
+      "kind": "escalation",
+      "expected_code": "ACKNOWLEDGED_EXCEPTION",
+      "check_source": "fictional exception receipt",
+      "criterion": "Obtain receipt acknowledgement and preserve unresolved status"
+    }
+  ]
+}

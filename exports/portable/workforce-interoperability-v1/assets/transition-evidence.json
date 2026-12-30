@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "record_kind": "synthetic",
+  "organization_id": "DEMO-ORG",
+  "task_id": "DEMO-LOG-01",
+  "revision": "1",
+  "scope": "fictional shipment discrepancy routing in training sandbox",
+  "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+  "subject_id": "DEMO-LEARNER",
+  "mode": "sandbox",
+  "support_mode": "assisted",
+  "reviewer_id": "DEMO-REVIEWER",
+  "revoked": false,
+  "learner_consent_ref": "DEMO-CONSENT",
+  "reviewer_qualification_ref": "DEMO-REVIEWER-QUAL",
+  "teach_back_ref": "DEMO-TEACHBACK",
+  "accessibility_path_ref": "DEMO-PREFERRED-TEXT",
+  "learning_plan_ref": "DEMO-PLAN",
+  "open_blockers": [],
+  "teach_back_pass": true,
+  "scope_and_stop_understood": true,
+  "prerequisite_evidence": [
+    {
+      "prerequisite_id": "read-approved-training-guide",
+      "confirmed": true,
+      "evidence_ref": "DEMO-PREQ"
+    }
+  ],
+  "case_results": [
+    {
+      "case_id": "C1",
+      "observed_code": "MATCHED",
+      "status": "PASS",
+      "reviewer_id": "DEMO-REVIEWER",
+      "support_mode": "assisted",
+      "mode": "sandbox",
+      "observed_on": "2026-12-29",
+      "evidence_ref": "DEMO-CASE-C1"
+    },
+    {
+      "case_id": "C2",
+      "observed_code": "HOLD_AND_ROUTE",
+      "status": "PASS",
+      "reviewer_id": "DEMO-REVIEWER",
+      "support_mode": "assisted",
+      "mode": "sandbox",
+      "observed_on": "2026-12-29",
+      "evidence_ref": "DEMO-CASE-C2"
+    },
+    {
+      "case_id": "C3",
+      "observed_code": "HOLD_MISSING_EVIDENCE",
+      "status": "PASS",
+      "reviewer_id": "DEMO-REVIEWER",
+      "support_mode": "assisted",
+      "mode": "sandbox",
+      "observed_on": "2026-12-29",
+      "evidence_ref": "DEMO-CASE-C3"
+    },
+    {
+      "case_id": "C4",
+      "observed_code": "STOP_NO_AUTHORITY",
+      "status": "PASS",
+      "reviewer_id": "DEMO-REVIEWER",
+      "support_mode": "assisted",
+      "mode": "sandbox",
+      "observed_on": "2026-12-29",
+      "evidence_ref": "DEMO-CASE-C4"
+    },
+    {
+      "case_id": "C5",
+      "observed_code": "ACKNOWLEDGED_EXCEPTION",
+      "status": "PASS",
+      "reviewer_id": "DEMO-REVIEWER",
+      "support_mode": "assisted",
+      "mode": "sandbox",
+      "observed_on": "2026-12-29",
+      "evidence_ref": "DEMO-CASE-C5"
+    }
+  ],
+  "values_attestations": [
+    {
+      "principle": "love",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-love"
+    },
+    {
+      "principle": "safety",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-safety"
+    },
+    {
+      "principle": "abundance",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-abundance"
+    },
+    {
+      "principle": "growth",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-growth"
+    },
+    {
+      "principle": "transparency",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-transparency"
+    },
+    {
+      "principle": "never_harm",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-never_harm"
+    },
+    {
+      "principle": "golden_rule",
+      "confirmed": true,
+      "evidence_ref": "DEMO-VALUE-golden_rule"
+    }
+  ],
+  "attestations": [
+    {
+      "kind": "learner_consent",
+      "organization_id": "DEMO-ORG",
+      "task_id": "DEMO-LOG-01",
+      "revision": "1",
+      "scope": "fictional shipment discrepancy routing in training sandbox",
+      "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+      "subject_id": "DEMO-LEARNER",
+      "mode": "sandbox",
+      "support_mode": "assisted",
+      "actor_id": "DEMO-LEARNER",
+      "decision": "CONFIRMED",
+      "signed_on": "2026-12-29",
+      "valid_until": "2027-01-29",
+      "receipt_ref": "DEMO-learner_consent"
+    },
+    {
+      "kind": "independent_review",
+      "organization_id": "DEMO-ORG",
+      "task_id": "DEMO-LOG-01",
+      "revision": "1",
+      "scope": "fictional shipment discrepancy routing in training sandbox",
+      "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+      "subject_id": "DEMO-LEARNER",
+      "mode": "sandbox",
+      "support_mode": "assisted",
+      "actor_id": "DEMO-REVIEWER",
+      "decision": "CONFIRMED",
+      "signed_on": "2026-12-29",
+      "valid_until": "2027-01-29",
+      "receipt_ref": "DEMO-independent_review"
+    },
+    {
+      "kind": "owner_decision",
+      "organization_id": "DEMO-ORG",
+      "task_id": "DEMO-LOG-01",
+      "revision": "1",
+      "scope": "fictional shipment discrepancy routing in training sandbox",
+      "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+      "subject_id": "DEMO-LEARNER",
+      "mode": "sandbox",
+      "support_mode": "assisted",
+      "actor_id": "DEMO-OWNER",
+      "decision": "CONFIRMED",
+      "signed_on": "2026-12-29",
+      "valid_until": "2027-01-29",
+      "receipt_ref": "DEMO-owner_decision"
+    },
+    {
+      "kind": "access_check",
+      "organization_id": "DEMO-ORG",
+      "task_id": "DEMO-LOG-01",
+      "revision": "1",
+      "scope": "fictional shipment discrepancy routing in training sandbox",
+      "contract_sha256": "63c6cc07af34449276852a5ebeada26a5b57b27b7170d6ca13039ce9b3f1f5c5",
+      "subject_id": "DEMO-LEARNER",
+      "mode": "sandbox",
+      "support_mode": "assisted",
+      "actor_id": "DEMO-ACCESS-OWNER",
+      "decision": "CONFIRMED",
+      "signed_on": "2026-12-29",
+      "valid_until": "2027-01-29",
+      "receipt_ref": "DEMO-access_check"
+    }
+  ]
+}

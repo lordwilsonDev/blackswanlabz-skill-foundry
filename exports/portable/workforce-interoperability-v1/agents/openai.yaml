@@ -1,0 +1,4 @@
+interface:
+  display_name: "BlackSwanLabz Workforce Interoperability"
+  short_description: "Verify task-level cross-role readiness and handoffs"
+  default_prompt: "Use $blackswanlabz-workforce-interoperability to build a safe, verified transition between these roles."
